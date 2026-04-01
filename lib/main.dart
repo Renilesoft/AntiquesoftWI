@@ -145,7 +145,7 @@ class _AntiqueSoftAppState extends State<AntiqueSoftApp> {
         badge: true,
         sound: true,
         
-        announcement: false,
+        announcement:  false,
         carPlay: false,
         criticalAlert: false,
         provisional: false,
